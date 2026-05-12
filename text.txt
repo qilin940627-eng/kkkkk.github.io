@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>trivago 旅遊行銷自動化頁面</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <!-- 導航欄 -->
+    <nav class="bg-white shadow-sm p-4 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-orange-500">trivago <span class="text-blue-600">Marketing</span></h1>
+            <a href="#optin" class="bg-blue-600 text-white px-4 py-2 rounded-full text-sm">領取免費手冊</a>
+        </div>
+    </nav>
+
+    <!-- 名單蒐集頁 (Opt-in Section) -->
+    <section id="optin" class="py-16 bg-gradient-to-r from-blue-600 to-indigo-700 text-white text-center">
+        <div class="max-w-3xl mx-auto px-4">
+            <h2 class="text-4xl font-bold mb-4">別再當訂房冤大頭！</h2>
+            <p class="text-xl mb-8 opacity-90">下載《2026 隱藏版省錢術》，掌握全球飯店比價的終極秘密。</p>
+            <div class="bg-white p-8 rounded-lg shadow-xl text-gray-800">
+                <form action="#" class="flex flex-col md:flex-row gap-4">
+                    <input type="text" placeholder="您的名字" class="flex-1 p-3 border border-gray-300 rounded" required>
+                    <input type="email" placeholder="電子郵件" class="flex-1 p-3 border border-gray-300 rounded" required>
+                    <button type="submit" class="bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 px-8 rounded transition">立即免費獲取</button>
+                </form>
+                <p class="mt-4 text-sm text-gray-500">我們承諾不寄送垃圾郵件，僅分享旅遊乾貨。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 銷售頁 (Sales Section - 3 Categories) -->
+    <section class="py-20 max-w-6xl mx-auto px-4">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-gray-800">為您的旅程選擇最佳方案</h2>
+            <p class="text-gray-600 mt-2">根據您的旅遊風格，我們已為您篩選出最划算的選擇</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- 類別 1: 小資極致省 -->
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100 hover:scale-105 transition">
+                <div class="bg-green-500 text-white text-center py-2 text-sm font-bold uppercase">超值首選</div>
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold mb-2 text-gray-800">極致小資方案</h3>
+                    <p class="text-gray-600 mb-6">專為預算有限的冒險家設計，專注於交通便利且評分 8.0 以上的青旅與商旅。</p>
+                    <ul class="space-y-3 mb-8 text-sm text-gray-700">
+                        <li>✅ 每晚預算：$1,500 以下</li>
+                        <li>✅ 靠近大眾運輸工具</li>
+                        <li>✅ trivago 認證最低價</li>
+                    </ul>
+                    <a href="https://www.trivago.com" class="block text-center bg-blue-600 text-white py-3 rounded-lg font-bold">查看飯店列表</a>
+                </div>
+            </div>
+
+            <!-- 類別 2: 高奢度假風 -->
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100 hover:scale-105 transition">
+                <div class="bg-indigo-500 text-white text-center py-2 text-sm font-bold uppercase">豪華享受</div>
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold mb-2 text-gray-800">五星比價方案</h3>
+                    <p class="text-gray-600 mb-6">住得好不代表要花得多。透過我們專利的演算法，找出五星飯店的限時 bug 價。</p>
+                    <ul class="space-y-3 mb-8 text-sm text-gray-700">
+                        <li>✅ 頂級度假村/五星飯店</li>
+                        <li>✅ 價差可達 40% 以上</li>
+                        <li>✅ 享早鳥優先訂購權</li>
+                    </ul>
+                    <a href="https://www.trivago.com" class="block text-center bg-blue-600 text-white py-3 rounded-lg font-bold">開始奢華之旅</a>
+                </div>
+            </div>
+
+            <!-- 類別 3: 溫馨家庭趣 -->
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden border border-gray-100 hover:scale-105 transition">
+                <div class="bg-orange-500 text-white text-center py-2 text-sm font-bold uppercase">家庭友善</div>
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold mb-2 text-gray-800">全家出遊方案</h3>
+                    <p class="text-gray-600 mb-6">多人入住最划算！自動篩選含早餐、兒童免加價及有超大活動空間的房型。</p>
+                    <ul class="space-y-3 mb-8 text-sm text-gray-700">
+                        <li>✅ 4-6 人大空間套房</li>
+                        <li>✅ 包含免費早餐與停車</li>
+                        <li>✅ 鄰近景點與便利店</li>
+                    </ul>
+                    <a href="https://www.trivago.com" class="block text-center bg-blue-600 text-white py-3 rounded-lg font-bold">尋找家庭套房</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer class="bg-gray-800 text-gray-400 py-10 text-center text-sm">
+        <p>&copy; 2026 trivago Marketing Demo. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
